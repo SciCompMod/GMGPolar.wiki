@@ -4,7 +4,7 @@ C++ Coding Guidelines
 ======================
 
 C++ Standard:
- - C++ 14
+ - C++ 20
 
 Naming rules:
   - Classes begin with small letters , e.g. ``class myclass ``
